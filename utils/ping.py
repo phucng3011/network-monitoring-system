@@ -3,7 +3,7 @@ import subprocess
 def ping_host(host):
     try:
         result = subprocess.run(
-            ["ping", "-c", "1", host],
+            ["ping", "-n", "1", host],
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
             text=True
