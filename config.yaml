@@ -1,0 +1,14 @@
+targets:
+  - name: Google DNS
+    type: ping
+    host: 8.8.8.8
+
+  - name: Website Test
+    type: http
+    url: https://www.google.com
+
+interval: 10  # seconds
+
+alert:
+  enable: true
+  method: console
